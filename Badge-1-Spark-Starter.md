@@ -56,7 +56,7 @@ end
 
 ### Try Running It!
 ```bash
-appyscript simulate pet_buttons.appy --button-a
+node dist/cli.js simulate pet_buttons.appy --button-a
 ```
 
 ---
